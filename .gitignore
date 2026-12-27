@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+
+# Database backups
+data/backups/
+
+# Private runtime database
+data/medistock-store.json
+
+# Temporary AI Studio files
+.aistudio/**/tempmediaStorage/
+.aistudio/**/.tempmediaStorage/

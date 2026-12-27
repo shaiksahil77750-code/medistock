@@ -1,0 +1,8 @@
+{
+  "name": "Remix MediStock",
+  "description": "Medical inventory management and automated stock monitoring platform for hospitals and clinics to track pharmaceutical supplies, expiry dates, dispensing logs, and purchase orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
